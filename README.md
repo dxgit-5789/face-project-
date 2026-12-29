@@ -1,2 +1,1 @@
-# face-project-
-face Recognized project 
+Real-time webcam face recognition with blink-based liveness detection. Matches faces against images in known_faces/, labels unrecognized faces as “Unknown,” and indicates whether a face appears live based on blinking.
